@@ -5,7 +5,7 @@ export interface Project {
   longDescription: string;
   image: string;
   technologies: string[];
-  github: string;
+  github?: string;
   demo?: string;
   features: string[];
   category: string;

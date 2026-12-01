@@ -11,8 +11,8 @@ export const skillGroups: SkillGroup[] = [
       { id: "tailwind", name: "Tailwind CSS", level: 92, category: "frontend" },
       { id: "html", name: "HTML5", level: 95, category: "frontend" },
       { id: "css", name: "CSS3", level: 90, category: "frontend" },
-      { id: "framer", name: "Framer Motion", level: 78, category: "frontend" },
-      { id: "redux", name: "Redux", level: 72, category: "frontend" },
+      // { id: "framer", name: "Framer Motion", level: 78, category: "frontend" },
+      // { id: "redux", name: "Redux", level: 72, category: "frontend" },
     ],
   },
   {
@@ -22,8 +22,8 @@ export const skillGroups: SkillGroup[] = [
       { id: "nodejs", name: "Node.js", level: 80, category: "backend" },
       { id: "express", name: "Express.js", level: 78, category: "backend" },
       { id: "php", name: "PHP", level: 82, category: "backend" },
-      { id: "laravel", name: "Laravel", level: 80, category: "backend" },
-      { id: "python", name: "Python", level: 68, category: "backend" },
+      // { id: "laravel", name: "Laravel", level: 80, category: "backend" },
+      // { id: "python", name: "Python", level: 68, category: "backend" },
     ],
   },
   {
@@ -32,9 +32,9 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { id: "mysql", name: "MySQL", level: 85, category: "database" },
       { id: "postgresql", name: "PostgreSQL", level: 78, category: "database" },
-      { id: "mongodb", name: "MongoDB", level: 72, category: "database" },
-      { id: "firebase", name: "Firebase", level: 75, category: "database" },
-      { id: "prisma", name: "Prisma", level: 70, category: "database" },
+      // { id: "mongodb", name: "MongoDB", level: 72, category: "database" },
+      // { id: "firebase", name: "Firebase", level: 75, category: "database" },
+      // { id: "prisma", name: "Prisma", level: 70, category: "database" },
     ],
   },
   {
@@ -45,8 +45,8 @@ export const skillGroups: SkillGroup[] = [
       { id: "github", name: "GitHub", level: 88, category: "tools" },
       { id: "docker", name: "Docker", level: 65, category: "tools" },
       { id: "vercel", name: "Vercel", level: 85, category: "tools" },
-      { id: "postman", name: "Postman", level: 82, category: "tools" },
-      { id: "figma", name: "Figma", level: 75, category: "tools" },
+      // { id: "postman", name: "Postman", level: 82, category: "tools" },
+      // { id: "figma", name: "Figma", level: 75, category: "tools" },
     ],
   },
   {
@@ -55,9 +55,9 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { id: "javascript", name: "JavaScript", level: 90, category: "languages" },
       { id: "typescript2", name: "TypeScript", level: 85, category: "languages" },
-      { id: "php2", name: "PHP", level: 82, category: "languages" },
-      { id: "python2", name: "Python", level: 68, category: "languages" },
-      { id: "java", name: "Java", level: 62, category: "languages" },
+      // { id: "php2", name: "PHP", level: 82, category: "languages" },
+      // { id: "python2", name: "Python", level: 68, category: "languages" },
+      // { id: "java", name: "Java", level: 62, category: "languages" },
     ],
   },
   {

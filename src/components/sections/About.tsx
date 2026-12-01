@@ -16,7 +16,7 @@ import MyProfileImage from "@/public/images/me-profile.jpg";
 
 const highlights = [
   { icon: MapPin, label: "Based in", value: "Philippines" },
-  { icon: Calendar, label: "Experience", value: "4+ Years" },
+  { icon: Calendar, label: "Experience", value: "3+ Years" },
   {
     icon: GraduationCap,
     label: "Education",

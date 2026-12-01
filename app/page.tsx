@@ -106,7 +106,7 @@ export default function Home() {
           <Projects />
           <Experience />
           <Services />
-          <Certificates />
+          {/* <Certificates /> */}
           <Contact />
         </main>
 

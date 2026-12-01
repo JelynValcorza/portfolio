@@ -9,7 +9,7 @@ import profileImage from "@/src/components/sections/profile.png";
 
 const stats = [
   { label: "Years Experience", value: "3+" },
-  { label: "Projects Built", value: "15+" },
+  { label: "Projects Built", value: "3+" },
   { label: "Technologies", value: "20+" },
   { label: "Organizations", value: "3+" },
 ];
@@ -210,7 +210,7 @@ export function Hero() {
                 className="absolute -left-14 top-10 bg-card border border-blue-500/20 dark:border-blue-400/20 rounded-2xl p-3.5 shadow-xl"
               >
                 <p className="text-2xl font-bold text-gradient leading-none">
-                  4+
+                  3+
                 </p>
                 <p className="text-xs text-muted-foreground mt-0.5">
                   Years Exp.
@@ -224,7 +224,7 @@ export function Hero() {
                 className="absolute -right-14 bottom-10 bg-card border border-violet-500/20 dark:border-violet-400/20 rounded-2xl p-3.5 shadow-xl"
               >
                 <p className="text-2xl font-bold text-gradient leading-none">
-                  15+
+                  3+
                 </p>
                 <p className="text-xs text-muted-foreground mt-0.5">Projects</p>
               </motion.div>
